@@ -3,7 +3,9 @@
 ####################################################################################################################
 
 version: "1.0"
-linter: qodana-jvm
+linter: jetbrains/qodana-jvm:2026.2
+projectJDK: "11"
+bootstrap: mvn -B -q -DskipTests compile
 profile:
   name: qodana.recommended
 include:
