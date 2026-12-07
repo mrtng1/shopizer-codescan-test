@@ -4,8 +4,8 @@
 
 version: "1.0"
 linter: jetbrains/qodana-jvm:2026.2
-projectJDK: "11"
-bootstrap: sh ./mvnw -B -q -DskipTests compile
+projectJDK: "17"
+bootstrap: sh ./mvnw -B -DskipTests compile
 profile:
   name: qodana.recommended
 include:
